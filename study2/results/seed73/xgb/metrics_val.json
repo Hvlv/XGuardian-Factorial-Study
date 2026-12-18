@@ -1,0 +1,33 @@
+{
+ "model": "xgb",
+ "seed": 73,
+ "part": "val",
+ "elim_threshold_frozen": 0.3829615116119385,
+ "pm_threshold_frozen": 0.44220668853627515,
+ "pm_metrics": {
+  "tn": 691,
+  "fp": 77,
+  "fn": 31,
+  "tp": 21,
+  "f1_cheat": 0.28,
+  "precision": 0.21428571428571427,
+  "recall": 0.40384615384615385,
+  "fpr": 0.10026041666666667,
+  "accuracy": 0.8682926829268293,
+  "f1_weighted": 0.8864547389098051,
+  "ap": 0.131548336469194,
+  "auc": 0.6800130208333335,
+  "n_pm": 820,
+  "n_cheat_pm": 52
+ },
+ "elim_auc": 0.6491173295560637,
+ "elim_ap": 0.34650813651565293,
+ "n_windows": 5047,
+ "device": "cuda",
+ "repro": {
+  "max_abs_elim_score_diff": 0.0,
+  "max_abs_pm_score_diff": 1.1102230246251565e-16,
+  "n_pm_decision_mismatch": 2,
+  "n_elim_decision_mismatch": 0
+ }
+}

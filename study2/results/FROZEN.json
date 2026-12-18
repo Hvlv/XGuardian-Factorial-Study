@@ -1,0 +1,37 @@
+{
+ "status": "FROZEN",
+ "time": "2026-12-08 15:47:59",
+ "protocol_sha": "fbea7ebf60b101ff",
+ "code_sha256": {
+  "stage2_lib.py": "9f962e3cec5e12d2ec74e5b796a8b3d2c7c28c608492c397a696c457222c8974",
+  "stage2_train.py": "2b8ec24b0f26ea7e774158c3254d957dcd8d2503ae7c5e78886fdc5696609530",
+  "bench_stage2.py": "c8085f132268df5e6ce86f7f651be33330f26a53bccdf26bbe68abf4c04d0569"
+ },
+ "n_files_hashed": 85,
+ "manifest_sha256_of_manifest": "6b9104c56afc60dcd340e59c3626a06d75628423667ec4943e463bf9a41acb9b",
+ "test_access_proof": {
+  "load_asserts_train_val_only": false,
+  "source_lines_mentioning_test": [
+   "Only the train and validation partitions can be loaded here. The test partition is never read by this file.\"\"\"",
+   "ap.add_argument('--models', default='lr,xgb,bert'); ap.add_argument('--smoke', action='store_true', help='SMOKE TEST ONL"
+  ],
+  "logs_mentioning_test_files": "",
+  "test_files_in_inputs": [
+   "test_X.npy",
+   "test_ids.csv",
+   "test_y.npy"
+  ],
+  "no_test_array_loaded_by_code": true
+ },
+ "seeds": [
+  17,
+  42,
+  73
+ ],
+ "models": [
+  "lr",
+  "xgb",
+  "bert"
+ ],
+ "note": "Models, thresholds, RF and settings frozen. resume/ (optimizer state) is excluded from the manifest. Test partition not accessed."
+}

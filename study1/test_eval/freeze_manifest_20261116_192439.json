@@ -1,0 +1,816 @@
+{
+ "created_utc": "20261116_192439",
+ "script": "freeze_check.py v1.1 (agg_dim = 4*(1+6*F): 4 stats x (prob + W*F window features), W=6)",
+ "n_runs_found": 24,
+ "problems": [],
+ "same_test_partition_all_variants": true,
+ "test_partition": {
+  "w96_full": {
+   "test_ids_sha256": "82a51aa896a509b982582c5821014d5475a4db149bc786d64c2937e0993d43ba",
+   "test_ids_bytes": 316709,
+   "test_X_bytes": 14647424,
+   "test_y_bytes": 4896
+  },
+  "w96_reduced": {
+   "test_ids_sha256": "82a51aa896a509b982582c5821014d5475a4db149bc786d64c2937e0993d43ba",
+   "test_ids_bytes": 316709,
+   "test_X_bytes": 10985600,
+   "test_y_bytes": 4896
+  },
+  "w48_full": {
+   "test_ids_sha256": "82a51aa896a509b982582c5821014d5475a4db149bc786d64c2937e0993d43ba",
+   "test_ids_bytes": 316709,
+   "test_X_bytes": 7323776,
+   "test_y_bytes": 4896
+  },
+  "w48_reduced": {
+   "test_ids_sha256": "82a51aa896a509b982582c5821014d5475a4db149bc786d64c2937e0993d43ba",
+   "test_ids_bytes": 316709,
+   "test_X_bytes": 5492864,
+   "test_y_bytes": 4896
+  }
+ },
+ "runs": {
+  "seed17/gru_w96_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed17/gru_w96_full",
+   "model": "gru",
+   "win": 96,
+   "feat": "full",
+   "seed": 17,
+   "n_features": 8,
+   "elim_threshold": 0.5503321886062622,
+   "pm_threshold_val": 0.5765856347557875,
+   "resumes_at_epoch": [],
+   "epochs": 54,
+   "best_epoch": 4,
+   "sha256": {
+    "stage1_best.weights.h5": "cafa3bc9d7f95e4f4b8993bad94cfb60aba00e686074796c1a5558dd09eea49e",
+    "elimination_mlp.weights.h5": "324a86749f1b97dce78852aa6e71081ac27feaaa8ce0b6b4842b6587eac1d5a8",
+    "random_forest.joblib": "3e43d1ff67b97438259bd177a6cfdf9007efcf9fee6a90ca677023700d107f27",
+    "frozen_params.json": "3b2cd0537439944f3229a1ac8c8134e08a55140f9bb0183136a571c05d4ff115",
+    "result.json": "eb1ec5363f2e54c95acd1daa60d6ed2040370f6f0299b4de21ad957f5bcf88ac",
+    "stage1_done.json": "0d99e0ee9a60287307ca3789ac9aaf7cf02aa95dbd2db10686feb00202643fca",
+    "player_match_val_scores.csv": "3ad55d6ac1988c8cbfdecb445efb8e4eadf80680a4c2808e1909d59bcc8e8cfa"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 04:12:59",
+    "elimination_mlp.weights.h5": "2026-11-10 06:02:11",
+    "random_forest.joblib": "2026-11-10 06:02:15",
+    "frozen_params.json": "2026-11-10 06:02:15",
+    "result.json": "2026-11-10 06:02:15",
+    "stage1_done.json": "2026-11-10 06:00:14",
+    "player_match_val_scores.csv": "2026-11-10 06:02:15"
+   },
+   "checks_ok": true
+  },
+  "seed17/gru_w96_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed17/gru_w96_reduced",
+   "model": "gru",
+   "win": 96,
+   "feat": "reduced",
+   "seed": 17,
+   "n_features": 6,
+   "elim_threshold": 0.47161316871643066,
+   "pm_threshold_val": 0.7558906986040199,
+   "resumes_at_epoch": [],
+   "epochs": 56,
+   "best_epoch": 6,
+   "sha256": {
+    "stage1_best.weights.h5": "df2359b41e51efc5f9385da671179c89977037f04d125419ca2a298f53e75b1b",
+    "elimination_mlp.weights.h5": "de881d20bbdfaacb16e4247f34d9883659d02bd84504829cb8e598d27eca2b59",
+    "random_forest.joblib": "27d7d8f9617db62908a29e747185f8afeb476c362e2158605984b1b528e7151e",
+    "frozen_params.json": "e629b5e411715f826a0bb0f35fd3611e257d0c8b0d998799a1ec64d6f955c673",
+    "result.json": "68d94a9a250fcc7566a32af25f6ac74daf562c48aa601cf9281cec5d7a49b951",
+    "stage1_done.json": "f1d6b8e16b1b99aef51852291df68ce3c8d880defd82006a6f4fe6cbbcea509e",
+    "player_match_val_scores.csv": "a283ef19386532b08de29a6ef478bd3f007737bf4341601d87da5c06c7509dbc"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 06:16:19",
+    "elimination_mlp.weights.h5": "2026-11-10 08:07:31",
+    "random_forest.joblib": "2026-11-10 08:07:34",
+    "frozen_params.json": "2026-11-10 08:07:34",
+    "result.json": "2026-11-10 08:07:34",
+    "stage1_done.json": "2026-11-10 08:06:05",
+    "player_match_val_scores.csv": "2026-11-10 08:07:34"
+   },
+   "checks_ok": true
+  },
+  "seed17/gru_w48_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed17/gru_w48_full",
+   "model": "gru",
+   "win": 48,
+   "feat": "full",
+   "seed": 17,
+   "n_features": 8,
+   "elim_threshold": 0.53403240442276,
+   "pm_threshold_val": 0.8912605140152645,
+   "resumes_at_epoch": [],
+   "epochs": 57,
+   "best_epoch": 7,
+   "sha256": {
+    "stage1_best.weights.h5": "441ffddd1bba3bd04fc20a19402aae33b3eec9607e8cafd8db4f0ca29a3b5edc",
+    "elimination_mlp.weights.h5": "1173da649bac08c30024f69835bd266843bf080ccc796e691573b7c5a89919c4",
+    "random_forest.joblib": "4d7278ddab07fbc401514b7946ded06ba82626c74aaad34e4a54788e35c0ac10",
+    "frozen_params.json": "9ab1f8c101a4af54b99c9427cb07c7e4dcd3c7f800e8d313b2e12aa640e9f06a",
+    "result.json": "37e7926783489f855a302b2c4e5bf8ac535650910f670184704385e82dec0c62",
+    "stage1_done.json": "fc79ea401b7c397f3310805703bb67331c80e3b4cab40feb625217e495fea257",
+    "player_match_val_scores.csv": "20c273123328f080c5d50c8ef8037f8a4a3fc7e8b07a3d14963737ab0c86e7f6"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 08:15:11",
+    "elimination_mlp.weights.h5": "2026-11-10 09:07:44",
+    "random_forest.joblib": "2026-11-10 09:07:47",
+    "frozen_params.json": "2026-11-10 09:07:48",
+    "result.json": "2026-11-10 09:07:48",
+    "stage1_done.json": "2026-11-10 09:06:19",
+    "player_match_val_scores.csv": "2026-11-10 09:07:48"
+   },
+   "checks_ok": true
+  },
+  "seed17/gru_w48_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed17/gru_w48_reduced",
+   "model": "gru",
+   "win": 48,
+   "feat": "reduced",
+   "seed": 17,
+   "n_features": 6,
+   "elim_threshold": 0.47857216000556946,
+   "pm_threshold_val": 0.8911591550480287,
+   "resumes_at_epoch": [],
+   "epochs": 55,
+   "best_epoch": 5,
+   "sha256": {
+    "stage1_best.weights.h5": "408daa1c8cc865067a9f5db08bd990e0e687d2049bd099d25135cbda40885b13",
+    "elimination_mlp.weights.h5": "850e69ced26ae37846f5e6600146d5ab683ff93bb985d8ab9154d7b4045ccbea",
+    "random_forest.joblib": "8f2f53343ecfe1e9ba7cca8ce096deaff4295b44a5404ab6f8c94e39607f88ee",
+    "frozen_params.json": "bc9a3fdbb21a2ade7a853d58ca54efa614cc90540f1d92aa9c4ff5fb982a108b",
+    "result.json": "56e92f27fa861f3f589cc49dc6e0257c7b6405bcdd7e4884a14c2c06dde46f3f",
+    "stage1_done.json": "539f57c0c9efd8f0301744d0ea6755f566b0e45316338ff346e7bfd03b89266e",
+    "player_match_val_scores.csv": "b27511b861e12d7f221763c89728cd196862f049f1acc449900b0a4e448e2f6e"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 09:14:05",
+    "elimination_mlp.weights.h5": "2026-11-10 10:08:53",
+    "random_forest.joblib": "2026-11-10 10:08:55",
+    "frozen_params.json": "2026-11-10 10:08:55",
+    "result.json": "2026-11-10 10:08:55",
+    "stage1_done.json": "2026-11-10 10:06:45",
+    "player_match_val_scores.csv": "2026-11-10 10:08:55"
+   },
+   "checks_ok": true
+  },
+  "seed17/tcn_w96_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed17/tcn_w96_full",
+   "model": "tcn",
+   "win": 96,
+   "feat": "full",
+   "seed": 17,
+   "n_features": 8,
+   "elim_threshold": 0.4706341326236725,
+   "pm_threshold_val": 0.8277218129976255,
+   "resumes_at_epoch": [],
+   "epochs": 53,
+   "best_epoch": 3,
+   "sha256": {
+    "stage1_best.weights.h5": "15dcef2843c7d40751677044eeb7c282932a01d57d6909589d64431de9d888cf",
+    "elimination_mlp.weights.h5": "f00991bbd49372dea82a10c38f9e3c516ab68cde4f612d8ee28b7e070d2f76b7",
+    "random_forest.joblib": "8fcaeed263a068bfe660d386363b074a3182e36cee7bf9cee0ac33195725743d",
+    "frozen_params.json": "681b49a683aeef00a585553c2e40b7df98a6b32b4e5883ebcd976953eaf20dce",
+    "result.json": "fa2c2ee501e10a048f9d862de9460d36b73be6c6837fdbbfb809467bbe34ad6a",
+    "stage1_done.json": "e8ec21f1bff1dfe998155f029cef22b33e15cd0cf7b30da64e5b23a4c8795a17",
+    "player_match_val_scores.csv": "722573c9dbed7282babd18f182b7c0b780e4174b2eb1be925655b24c68a7c9f6"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 10:16:15",
+    "elimination_mlp.weights.h5": "2026-11-10 12:10:35",
+    "random_forest.joblib": "2026-11-10 12:10:37",
+    "frozen_params.json": "2026-11-10 12:10:37",
+    "result.json": "2026-11-10 12:10:37",
+    "stage1_done.json": "2026-11-10 12:08:49",
+    "player_match_val_scores.csv": "2026-11-10 12:10:37"
+   },
+   "checks_ok": true
+  },
+  "seed17/tcn_w96_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed17/tcn_w96_reduced",
+   "model": "tcn",
+   "win": 96,
+   "feat": "reduced",
+   "seed": 17,
+   "n_features": 6,
+   "elim_threshold": 0.4295564293861389,
+   "pm_threshold_val": 0.7057400303263099,
+   "resumes_at_epoch": [],
+   "epochs": 81,
+   "best_epoch": 31,
+   "sha256": {
+    "stage1_best.weights.h5": "0ea0c0ef0c0bcd5717a6ba079197dbb3a7738d6d14a3effc2eaee0629c366a48",
+    "elimination_mlp.weights.h5": "3327096273e311a41749e54e678b205e910bdeb84af956bf499431fb4c0acbcb",
+    "random_forest.joblib": "bd398cb61849136c51ace47df8e725d60281b8469264c6221ce2720c25d03a73",
+    "frozen_params.json": "5434e9cd826724c7e7e13f57750beb1b393d576f08e29fc7bf127f49690e5e57",
+    "result.json": "5736f9a708ab06aabd33261c0dbf4408fe99ce6c67ec372537d68f5bd1fe29d6",
+    "stage1_done.json": "60bb91c4910d82501ca26623d35190317349c5de2eff786721f86c6d676d27b6",
+    "player_match_val_scores.csv": "c0b6d1ad01488ca78ca966ddb0c789273c748b5c25071b6a67c7185a61dbecd8"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 13:19:27",
+    "elimination_mlp.weights.h5": "2026-11-10 15:11:25",
+    "random_forest.joblib": "2026-11-10 15:11:27",
+    "frozen_params.json": "2026-11-10 15:11:27",
+    "result.json": "2026-11-10 15:11:27",
+    "stage1_done.json": "2026-11-10 15:10:15",
+    "player_match_val_scores.csv": "2026-11-10 15:11:27"
+   },
+   "checks_ok": true
+  },
+  "seed17/tcn_w48_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed17/tcn_w48_full",
+   "model": "tcn",
+   "win": 48,
+   "feat": "full",
+   "seed": 17,
+   "n_features": 8,
+   "elim_threshold": 0.46320846676826477,
+   "pm_threshold_val": 0.8834620519073113,
+   "resumes_at_epoch": [
+    39
+   ],
+   "epochs": 56,
+   "best_epoch": 6,
+   "sha256": {
+    "stage1_best.weights.h5": "2a75216309c311cbcf53b187c9e3a7d2563bd140ab83511719c052f4faba7ed9",
+    "elimination_mlp.weights.h5": "4a90222d6770f8736a0b4c13d402b111127def8d85c520898fc31aad225c5f24",
+    "random_forest.joblib": "452f2ce48187ccf890af0566513db242e4fefdad860480c2ceb22d04c2cf4aa0",
+    "frozen_params.json": "13f81804f3dee53cd2081f05f7c57c5b50aed17bae6f257268f79d13051f8044",
+    "result.json": "2f0747e117501f4c7c13a11bb67d150bf75ed893ed6cd63378f5dec8622a0d80",
+    "stage1_done.json": "9a549b2ad6cf5e0fb551579b3091f8d493dabe18cfa170e7d45719a8c5291afd",
+    "player_match_val_scores.csv": "40e342787d588e7d9efd576c5f634eee5d4eb569a058818f17c961cca66bb68f"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 15:18:41",
+    "elimination_mlp.weights.h5": "2026-11-10 19:27:05",
+    "random_forest.joblib": "2026-11-10 19:27:07",
+    "frozen_params.json": "2026-11-10 19:27:08",
+    "result.json": "2026-11-10 19:27:08",
+    "stage1_done.json": "2026-11-10 19:25:46",
+    "player_match_val_scores.csv": "2026-11-10 19:27:08"
+   },
+   "checks_ok": true
+  },
+  "seed17/tcn_w48_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed17/tcn_w48_reduced",
+   "model": "tcn",
+   "win": 48,
+   "feat": "reduced",
+   "seed": 17,
+   "n_features": 6,
+   "elim_threshold": 0.5397933721542358,
+   "pm_threshold_val": 0.8739433247189272,
+   "resumes_at_epoch": [],
+   "epochs": 52,
+   "best_epoch": 2,
+   "sha256": {
+    "stage1_best.weights.h5": "c12f35d1cb95df893a02faa95e59be269f20dd81340f72e6b520afb4854b5e4f",
+    "elimination_mlp.weights.h5": "9d36efc78b47c4235b165e9720c48bf4afdbe501525c3fc799a95f3cb7cadad6",
+    "random_forest.joblib": "327e7e25d3786d1bdfaa2b286788a2438d1fa824ce6cac605855514da0c258b0",
+    "frozen_params.json": "5f91eb4dba71c59baffbf6855349ba6ad85e8fe815f6a623e916a979d8934ef3",
+    "result.json": "b59f71881d2b51ffa3d6d7df34cd139d64f777c77e542872edd4e330fd858a66",
+    "stage1_done.json": "542b72bb20c5aa659a72b7fc7b386bf27acf370222ebfeef7bde68182f2fe941",
+    "player_match_val_scores.csv": "1c94f13226907f97514fcf2859b59494c79b7bc1bf6ad55b7c95d7afae08549a"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 19:29:54",
+    "elimination_mlp.weights.h5": "2026-11-10 20:27:03",
+    "random_forest.joblib": "2026-11-10 20:27:05",
+    "frozen_params.json": "2026-11-10 20:27:05",
+    "result.json": "2026-11-10 20:27:05",
+    "stage1_done.json": "2026-11-10 20:24:15",
+    "player_match_val_scores.csv": "2026-11-10 20:27:05"
+   },
+   "checks_ok": true
+  },
+  "seed42/gru_w96_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed42/gru_w96_full",
+   "model": "gru",
+   "win": 96,
+   "feat": "full",
+   "seed": 42,
+   "n_features": 8,
+   "elim_threshold": 0.4486132264137268,
+   "pm_threshold_val": 0.7525228500612718,
+   "resumes_at_epoch": [],
+   "epochs": 51,
+   "best_epoch": 1,
+   "sha256": {
+    "stage1_best.weights.h5": "18a8b4e649e792d093b80d7d5c98656feabf1362255026e89bbdec0b24304eb8",
+    "elimination_mlp.weights.h5": "82423f9ebf5dbdcb6ed8a16a2bf588c32168780aebe323fcee0e6c2aa4934f5f",
+    "random_forest.joblib": "1c05e790afb5bf4d08b4be62ee48b283785b0d2d4ceaca8978fbe95a2150eeb4",
+    "frozen_params.json": "13711505f5e95dcac2ac74043e4bb09e609458c534943f9d14ebf51bcbb9ec69",
+    "result.json": "37f754dd1321a312f27867d6b781e095c2a710fdaebeec0ddd966a1cd003abcf",
+    "stage1_done.json": "6ca40a335ef0567a4403fe77d06915333a02dc2671fabab4cfa694bf76405b12",
+    "player_match_val_scores.csv": "194941e2648b2b5d2121731814b8c2d1cba0c21f70827d0a2a880666036be672"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 20:29:33",
+    "elimination_mlp.weights.h5": "2026-11-10 22:16:28",
+    "random_forest.joblib": "2026-11-10 22:16:32",
+    "frozen_params.json": "2026-11-10 22:16:32",
+    "result.json": "2026-11-10 22:16:32",
+    "stage1_done.json": "2026-11-10 22:14:35",
+    "player_match_val_scores.csv": "2026-11-10 22:16:32"
+   },
+   "checks_ok": true
+  },
+  "seed42/gru_w96_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed42/gru_w96_reduced",
+   "model": "gru",
+   "win": 96,
+   "feat": "reduced",
+   "seed": 42,
+   "n_features": 6,
+   "elim_threshold": 0.44285205006599426,
+   "pm_threshold_val": 0.7985064283484468,
+   "resumes_at_epoch": [],
+   "epochs": 56,
+   "best_epoch": 6,
+   "sha256": {
+    "stage1_best.weights.h5": "403c27907667e66b8fe8a68ed38f1fa65d7a2ead3dbc044ad53e638accf1acc2",
+    "elimination_mlp.weights.h5": "1d7b0a9f892d49d7af2f86ea8c2adaf431f2431da3cdf7f927f079a9e4ed3b49",
+    "random_forest.joblib": "c2476da21d2cc2e4232c4f82b59e90f2696a0d20035cc4c45078ebb7e3a9e87e",
+    "frozen_params.json": "c50f8238d3908e0e0de24e3428ef74fce0a39c18b623960a4f82346c150e7d90",
+    "result.json": "161334bf496f22bc98c63d6b3ad6fe4a957e6207ecf30f7b613677ceb7b96d4b",
+    "stage1_done.json": "775264e3c9318cf80fa4f2c035fab9e3986d4c7ad19663aa21b67028bb22dc2f",
+    "player_match_val_scores.csv": "6726e0b0cdd0bc3b3edb5d56fdb775ca4072593f746bd4bbaa53f16ab0c3415d"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-10 22:29:26",
+    "elimination_mlp.weights.h5": "2026-11-11 00:14:16",
+    "random_forest.joblib": "2026-11-11 00:14:19",
+    "frozen_params.json": "2026-11-11 00:14:19",
+    "result.json": "2026-11-11 00:14:19",
+    "stage1_done.json": "2026-11-11 00:13:15",
+    "player_match_val_scores.csv": "2026-11-11 00:14:19"
+   },
+   "checks_ok": true
+  },
+  "seed42/gru_w48_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed42/gru_w48_full",
+   "model": "gru",
+   "win": 48,
+   "feat": "full",
+   "seed": 42,
+   "n_features": 8,
+   "elim_threshold": 0.46358051896095276,
+   "pm_threshold_val": 0.8180101545014941,
+   "resumes_at_epoch": [],
+   "epochs": 67,
+   "best_epoch": 17,
+   "sha256": {
+    "stage1_best.weights.h5": "cd80b83219788202c918f4ad6d6f1b7013ff27682210ded26ad6cff014378289",
+    "elimination_mlp.weights.h5": "4ffa9af915a460d450023869bece102c91612e74dc8c040f13138a540ffa89d4",
+    "random_forest.joblib": "2602a2bd330f0f4852c2719b5e8f6b502105fd5905bcc0b62bdf7aa5374472ba",
+    "frozen_params.json": "1a1021b76eb002f6bd1d688d90a98f5e2708986c6ae1dce95547f35dc35202db",
+    "result.json": "694f14bbb3148450cdd9e519cdd3dd1c8dcca3252ba96a93eb3c8bc2b4f0b77e",
+    "stage1_done.json": "383b90c1584bf6f870a9b13dee5188fed6d7c40b13af21bcff3896068b7b3507",
+    "player_match_val_scores.csv": "35fee08f1d7743e75d549c3048cde440f28b203f5608b7b28c208dd745931609"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 00:32:05",
+    "elimination_mlp.weights.h5": "2026-11-11 01:24:45",
+    "random_forest.joblib": "2026-11-11 01:24:47",
+    "frozen_params.json": "2026-11-11 01:24:47",
+    "result.json": "2026-11-11 01:24:47",
+    "stage1_done.json": "2026-11-11 01:23:43",
+    "player_match_val_scores.csv": "2026-11-11 01:24:47"
+   },
+   "checks_ok": true
+  },
+  "seed42/gru_w48_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed42/gru_w48_reduced",
+   "model": "gru",
+   "win": 48,
+   "feat": "reduced",
+   "seed": 42,
+   "n_features": 6,
+   "elim_threshold": 0.5439071655273438,
+   "pm_threshold_val": 0.8734455320893353,
+   "resumes_at_epoch": [],
+   "epochs": 54,
+   "best_epoch": 4,
+   "sha256": {
+    "stage1_best.weights.h5": "c8687eba8a70db05dea856a4eef00037bd11f0cd95037808c23d713203595e4a",
+    "elimination_mlp.weights.h5": "0294542b2623026a38de7766d76fca65c0a74d2f2c00f576be8c78b7aba6c7fb",
+    "random_forest.joblib": "60dae9b423fb0c2e16f2a9e192dd4a011094e8f399bcb3a8dbe3aad52ecc32d9",
+    "frozen_params.json": "28657c0b32d2b23c71485627cd744d05775a7d4365d6c0e9163ee434a7f2bfca",
+    "result.json": "a493a846a2b37b2a76ce8315b8958ba5df4546fecc53326a0046a6a5b812818f",
+    "stage1_done.json": "1331c0483277545e6333379fae164cadb62a4d0e7ce698207d029b7db895ea1a",
+    "player_match_val_scores.csv": "8008cef0322903855285cee9f5f592d71d63a738cad372d23c64f9ebd7b5a9e6"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 01:29:42",
+    "elimination_mlp.weights.h5": "2026-11-11 02:25:22",
+    "random_forest.joblib": "2026-11-11 02:25:25",
+    "frozen_params.json": "2026-11-11 02:25:26",
+    "result.json": "2026-11-11 02:25:26",
+    "stage1_done.json": "2026-11-11 02:23:36",
+    "player_match_val_scores.csv": "2026-11-11 02:25:26"
+   },
+   "checks_ok": true
+  },
+  "seed42/tcn_w96_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed42/tcn_w96_full",
+   "model": "tcn",
+   "win": 96,
+   "feat": "full",
+   "seed": 42,
+   "n_features": 8,
+   "elim_threshold": 0.4572080373764038,
+   "pm_threshold_val": 0.8147879032870758,
+   "resumes_at_epoch": [],
+   "epochs": 52,
+   "best_epoch": 2,
+   "sha256": {
+    "stage1_best.weights.h5": "14344bc1e38a170e66edd08d79740eedcef187b66fca5b55d5b62b74cc1deb38",
+    "elimination_mlp.weights.h5": "f739b0f11da3364a880773ea8d50dc9620becf71a3e9ceb74636210c8e473629",
+    "random_forest.joblib": "14e4f522c2e9893e89f3ace39b8cdfc627dc9507bb4fa011140f2dc4b0d9f9c4",
+    "frozen_params.json": "37b1a6af04d09c24806ca1c5c7d29b9a5568325d02f976f521dc1ea5ef577b6f",
+    "result.json": "482cd62069ff61bcddd001c0f5cacd629d6b1f8036e30ab85b1f5245afb4e2d5",
+    "stage1_done.json": "02b2d60a0dc830a2b75630b58c5e7eb5a84c51e6f3a6e62afee031c58ed683d5",
+    "player_match_val_scores.csv": "c41c28fa4fcb3548438db5bed260121808fb10122a891550bf38fce4f93bafdb"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 02:30:34",
+    "elimination_mlp.weights.h5": "2026-11-11 04:24:15",
+    "random_forest.joblib": "2026-11-11 04:24:17",
+    "frozen_params.json": "2026-11-11 04:24:18",
+    "result.json": "2026-11-11 04:24:18",
+    "stage1_done.json": "2026-11-11 04:22:42",
+    "player_match_val_scores.csv": "2026-11-11 04:24:18"
+   },
+   "checks_ok": true
+  },
+  "seed42/tcn_w96_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed42/tcn_w96_reduced",
+   "model": "tcn",
+   "win": 96,
+   "feat": "reduced",
+   "seed": 42,
+   "n_features": 6,
+   "elim_threshold": 0.41963672637939453,
+   "pm_threshold_val": 0.897878393304886,
+   "resumes_at_epoch": [],
+   "epochs": 51,
+   "best_epoch": 1,
+   "sha256": {
+    "stage1_best.weights.h5": "132f511cdefa7a30980a511cf2a1154ecad92d26924ba7164fe16c328500c3ab",
+    "elimination_mlp.weights.h5": "c791d6baa503b7ddb5f40cf866738880296b80410efedc5adf770d8245dd58ed",
+    "random_forest.joblib": "bbf39843349a6af005ee4004e338b38903815da47b9e81bc4ccf43d013ec28e2",
+    "frozen_params.json": "3fcf3c1be4afe05f3d67c39cc0706a73e0971e7e4c957d49182b14d43a69f27a",
+    "result.json": "a1c69272bc5be3e1590fe34888f0da2522b3236bbe77a772876b01af4d240177",
+    "stage1_done.json": "1c8676ed2ec537bd06579f3380868d9588eba4016b52a80cb615c9879beb4466",
+    "player_match_val_scores.csv": "a82dff1b9c9e6b3a55b4cce98f7ee09a5101c6f59c39679403c600cfc991e82a"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 04:26:52",
+    "elimination_mlp.weights.h5": "2026-11-11 06:24:07",
+    "random_forest.joblib": "2026-11-11 06:24:09",
+    "frozen_params.json": "2026-11-11 06:24:09",
+    "result.json": "2026-11-11 06:24:09",
+    "stage1_done.json": "2026-11-11 06:21:59",
+    "player_match_val_scores.csv": "2026-11-11 06:24:09"
+   },
+   "checks_ok": true
+  },
+  "seed42/tcn_w48_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed42/tcn_w48_full",
+   "model": "tcn",
+   "win": 48,
+   "feat": "full",
+   "seed": 42,
+   "n_features": 8,
+   "elim_threshold": 0.4748496115207672,
+   "pm_threshold_val": 0.781166326639309,
+   "resumes_at_epoch": [],
+   "epochs": 54,
+   "best_epoch": 4,
+   "sha256": {
+    "stage1_best.weights.h5": "e8e614ed420f9bba474c9b1dfa5ea43254912fb8be45a69b5ba008dcfd9d7905",
+    "elimination_mlp.weights.h5": "ffd9e535602e7435a6f3e078da80f7a5514071efe054f37f3f9c4b6b334d569b",
+    "random_forest.joblib": "9da237350432f3bd9a9c3b9f44299130b5170794d6e8b843b65a97bc9ad2d705",
+    "frozen_params.json": "0b8a6b6b8fe058154a59cf4611131e451e013ee07746839949d0b852f53a3e68",
+    "result.json": "1db16d56c551088353a8954a0ea86648f3333b53daf512738a100cfc425ae5f6",
+    "stage1_done.json": "5cd236e3dbc3f88131bd229e4b935eb60c1c0e2f2e0ce8a341a2c7fe47053b3f",
+    "player_match_val_scores.csv": "1b0fa1991d7aff5842e701326d74d8c26c3792cf766aca04c79e221c6b344431"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 06:28:56",
+    "elimination_mlp.weights.h5": "2026-11-11 07:27:40",
+    "random_forest.joblib": "2026-11-11 07:27:43",
+    "frozen_params.json": "2026-11-11 07:27:43",
+    "result.json": "2026-11-11 07:27:43",
+    "stage1_done.json": "2026-11-11 07:26:10",
+    "player_match_val_scores.csv": "2026-11-11 07:27:43"
+   },
+   "checks_ok": true
+  },
+  "seed42/tcn_w48_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed42/tcn_w48_reduced",
+   "model": "tcn",
+   "win": 48,
+   "feat": "reduced",
+   "seed": 42,
+   "n_features": 6,
+   "elim_threshold": 0.5275747179985046,
+   "pm_threshold_val": 0.8095975595396335,
+   "resumes_at_epoch": [],
+   "epochs": 53,
+   "best_epoch": 3,
+   "sha256": {
+    "stage1_best.weights.h5": "69f89141ac7091311178a2f4e6b62a1bd69c3fe3dc69c790ecf6b0f3760f4d7d",
+    "elimination_mlp.weights.h5": "868012edce7dbb84ec09d957e6685af0f4bc18ee060a99355f3522c23757b047",
+    "random_forest.joblib": "154181ca432a6a55876e275504de22f5a1695febff843d409a8cf1700aef5865",
+    "frozen_params.json": "1e7b2351d89d746a1591e72e3b47daca6dfd442c18a8300fef39f8c96114daa5",
+    "result.json": "23e24756bde7b4c10d98834c1d2302c1dd7da8eea77bcd9f7aeb4feec1fc0267",
+    "stage1_done.json": "ff13ce2a1778b2491131b3fc334449f62d226bd8244ae749b97ccbcf792281d8",
+    "player_match_val_scores.csv": "0fd43e1bb5cbbe6f58fd255cffd0a1a4ea81f618394a6843cfc561b8750e4099"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 07:31:55",
+    "elimination_mlp.weights.h5": "2026-11-11 08:31:36",
+    "random_forest.joblib": "2026-11-11 08:31:38",
+    "frozen_params.json": "2026-11-11 08:31:39",
+    "result.json": "2026-11-11 08:31:39",
+    "stage1_done.json": "2026-11-11 08:28:42",
+    "player_match_val_scores.csv": "2026-11-11 08:31:39"
+   },
+   "checks_ok": true
+  },
+  "seed73/gru_w96_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed73/gru_w96_full",
+   "model": "gru",
+   "win": 96,
+   "feat": "full",
+   "seed": 73,
+   "n_features": 8,
+   "elim_threshold": 0.4821384847164154,
+   "pm_threshold_val": 0.8832631128766744,
+   "resumes_at_epoch": [
+    46
+   ],
+   "epochs": 55,
+   "best_epoch": 5,
+   "sha256": {
+    "stage1_best.weights.h5": "20bad370462095c2800d48ff686965efd9a063fd76f72943d674eb3e6805e89b",
+    "elimination_mlp.weights.h5": "09a5bea9e36e02183780e1ad709d9c3a27f13c1249fe6717bad8ec919ea06a34",
+    "random_forest.joblib": "b93575da800e422a894ea0dca364ff3ff3cd47d998cc890758671908ff6da77e",
+    "frozen_params.json": "6e062eefdc8dd34372724b1c915cb28fec4a800ebe60cf30f72e36987feae16a",
+    "result.json": "e5d54434712170f4e30d5e454798a47569b1930f0e2b1deb21bfc1780e9a0bc6",
+    "stage1_done.json": "2e6b9ee11ad743ff95363fb5eed7f84bde7fd2dafa04954e2d22737b1adc8d60",
+    "player_match_val_scores.csv": "b8d156f995c98827cac03a39a73f70ae597ec8818afc5f2b3b937ecc3aa5a24d"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 08:43:36",
+    "elimination_mlp.weights.h5": "2026-11-11 12:08:24",
+    "random_forest.joblib": "2026-11-11 12:08:27",
+    "frozen_params.json": "2026-11-11 12:08:27",
+    "result.json": "2026-11-11 12:08:27",
+    "stage1_done.json": "2026-11-11 12:07:09",
+    "player_match_val_scores.csv": "2026-11-11 12:08:27"
+   },
+   "checks_ok": true
+  },
+  "seed73/gru_w96_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed73/gru_w96_reduced",
+   "model": "gru",
+   "win": 96,
+   "feat": "reduced",
+   "seed": 73,
+   "n_features": 6,
+   "elim_threshold": 0.45705533027648926,
+   "pm_threshold_val": 0.7422065999377714,
+   "resumes_at_epoch": [],
+   "epochs": 51,
+   "best_epoch": 1,
+   "sha256": {
+    "stage1_best.weights.h5": "9597001b64316d8be9ad64445cf0bbb325179bc7faedf2edf0424a0b92efe650",
+    "elimination_mlp.weights.h5": "68983b50811ef894868440b0ff46e7e611b6a51b8d52f3bc69004d69c37d0202",
+    "random_forest.joblib": "36353e250a15948e388a2b9b5b9996ec45f1910b87292e713bad57130d30305b",
+    "frozen_params.json": "b38a9d7f72a17ac150e745e7e8c9e309dc4477917ef568fd1eb1f0acba10e45b",
+    "result.json": "a769f4e4c25e006d7253dff7b2a645e0333864bc55fc7944806adfdf7b624a1f",
+    "stage1_done.json": "bf5fae8b281fa8965b88b8f388854888722ec32fdfec925d139cd56c8c158605",
+    "player_match_val_scores.csv": "a60cc6b6406d0b9088774e4810a9ad4d2557fb3886b160fcbc3546190b591698"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 12:11:11",
+    "elimination_mlp.weights.h5": "2026-11-11 14:06:02",
+    "random_forest.joblib": "2026-11-11 14:06:04",
+    "frozen_params.json": "2026-11-11 14:06:04",
+    "result.json": "2026-11-11 14:06:04",
+    "stage1_done.json": "2026-11-11 14:03:05",
+    "player_match_val_scores.csv": "2026-11-11 14:06:04"
+   },
+   "checks_ok": true
+  },
+  "seed73/gru_w48_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed73/gru_w48_full",
+   "model": "gru",
+   "win": 48,
+   "feat": "full",
+   "seed": 73,
+   "n_features": 8,
+   "elim_threshold": 0.4669764041900635,
+   "pm_threshold_val": 0.8834683463865153,
+   "resumes_at_epoch": [],
+   "epochs": 52,
+   "best_epoch": 2,
+   "sha256": {
+    "stage1_best.weights.h5": "9179b8010d511175620bdd6dca383562f1e380085deeb9c70f5f7b6db80d6c90",
+    "elimination_mlp.weights.h5": "3eea9ac25c3cf38202890695304e4034b831036bf587114e0041c2b620469e1e",
+    "random_forest.joblib": "808d9424c12d99092f7c8e1164cc2fc6584d21c2d0a9538ccf127b7479285634",
+    "frozen_params.json": "4dc1c95aa44a99d8584d6cc880f6733c974f7393216c50cb529e352d1030f25f",
+    "result.json": "4053d8d9a36e3fd6f57c340985ef23d5e7c11a28a6cd77ecb11331ed15b15bb1",
+    "stage1_done.json": "7927bf465b73d4835fcbd4decb1343f6c1fe2df0a6c28439b90d314230438442",
+    "player_match_val_scores.csv": "b06ad71ce18e34aebe5d2ec961872b4f9df8c787e15f92d11901edc26e9551cb"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 14:08:54",
+    "elimination_mlp.weights.h5": "2026-11-11 15:06:46",
+    "random_forest.joblib": "2026-11-11 15:06:48",
+    "frozen_params.json": "2026-11-11 15:06:48",
+    "result.json": "2026-11-11 15:06:48",
+    "stage1_done.json": "2026-11-11 15:04:44",
+    "player_match_val_scores.csv": "2026-11-11 15:06:48"
+   },
+   "checks_ok": true
+  },
+  "seed73/gru_w48_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed73/gru_w48_reduced",
+   "model": "gru",
+   "win": 48,
+   "feat": "reduced",
+   "seed": 73,
+   "n_features": 6,
+   "elim_threshold": 0.5091965794563293,
+   "pm_threshold_val": 0.8896718687158588,
+   "resumes_at_epoch": [],
+   "epochs": 52,
+   "best_epoch": 2,
+   "sha256": {
+    "stage1_best.weights.h5": "3f287d24ce01d7998c3190273ea9890fdf76c2508829fa4df0716312d6530aea",
+    "elimination_mlp.weights.h5": "bbe037a688dd5bcdda1387f7435e5639662f48e5db3be274051ed8a2810fdbcd",
+    "random_forest.joblib": "5aa0caac3ff4d2773eb091eaaa021dd1dfec4bc2f5a1daaad44209b3e8194015",
+    "frozen_params.json": "f1d56e87743b878d56d50575f71884efb04805c169d2af50d752a909b04ed4c6",
+    "result.json": "a0e00c3fa575666326be4bdbb1c3f58cf6792e9915c13a0a9af460d3ba79aaae",
+    "stage1_done.json": "b00a7af94a22b02a7f599903525b61420e0943472f0cfb2433e17382e649e85b",
+    "player_match_val_scores.csv": "035f1789ce8664bcc71f6fd40368351c0eb0200e4f37ed28eb3d079e3c041af4"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 15:09:38",
+    "elimination_mlp.weights.h5": "2026-11-11 16:06:45",
+    "random_forest.joblib": "2026-11-11 16:06:48",
+    "frozen_params.json": "2026-11-11 16:06:48",
+    "result.json": "2026-11-11 16:06:48",
+    "stage1_done.json": "2026-11-11 16:05:07",
+    "player_match_val_scores.csv": "2026-11-11 16:06:48"
+   },
+   "checks_ok": true
+  },
+  "seed73/tcn_w96_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed73/tcn_w96_full",
+   "model": "tcn",
+   "win": 96,
+   "feat": "full",
+   "seed": 73,
+   "n_features": 8,
+   "elim_threshold": 0.4382736384868622,
+   "pm_threshold_val": 0.8759117379474276,
+   "resumes_at_epoch": [],
+   "epochs": 59,
+   "best_epoch": 9,
+   "sha256": {
+    "stage1_best.weights.h5": "f312b9d8f5b8ba2b52a4789b83584e8211a9c918ee226cf9354d306e95d60271",
+    "elimination_mlp.weights.h5": "9a1e0bbf6a0e9f72589a61c53753eb3538cb6f959376bcfd0359631421eb012c",
+    "random_forest.joblib": "2968601cb5540b1479f62beb5519bb7c0947cc2248b6a2b93580a2ab17e851af",
+    "frozen_params.json": "f7865472dbf09e03134c6fa8e875666f5b619d3546f1b75362ee45964f25b003",
+    "result.json": "e537d681ac225fc76406b3e24fb7161c4e62b8b7fb85b12937e45e26a6d4a7d5",
+    "stage1_done.json": "2e448fe94ebc4caf309d8e10c3aeadf4eb22d4494f137ab9f3239baeed0cdb4b",
+    "player_match_val_scores.csv": "57a3e4da7d513ffd50e2b9a099a299219b37223b376493399df4cad223f7bc76"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 16:29:01",
+    "elimination_mlp.weights.h5": "2026-11-11 18:32:11",
+    "random_forest.joblib": "2026-11-11 18:32:14",
+    "frozen_params.json": "2026-11-11 18:32:14",
+    "result.json": "2026-11-11 18:32:14",
+    "stage1_done.json": "2026-11-11 18:30:01",
+    "player_match_val_scores.csv": "2026-11-11 18:32:14"
+   },
+   "checks_ok": true
+  },
+  "seed73/tcn_w96_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed73/tcn_w96_reduced",
+   "model": "tcn",
+   "win": 96,
+   "feat": "reduced",
+   "seed": 73,
+   "n_features": 6,
+   "elim_threshold": 0.4181302785873413,
+   "pm_threshold_val": 0.7162768006783211,
+   "resumes_at_epoch": [],
+   "epochs": 54,
+   "best_epoch": 4,
+   "sha256": {
+    "stage1_best.weights.h5": "f199b8d1ced2bf3f5b01b676c1cae13cfc109a8220cf805e3c492d181476ab8a",
+    "elimination_mlp.weights.h5": "a79bb55eb888ccb34f2f05a7b9a3828d5de9b02d9e8d0b5556398067ee651a8e",
+    "random_forest.joblib": "eb2867fd7e53bd11a75a613f24933c080fc54b1175cec3a2d4cf98bc7b16ab3d",
+    "frozen_params.json": "d775c1df321a63d4c8c7f42accf4181ebc1b04f83d7af0949fac95cee0b91fe7",
+    "result.json": "c6cbdcbb200327e496102e533a5eecbb06962ff2c0504c311f4e7bad2a0455bf",
+    "stage1_done.json": "879066098fedb9da00ad774acf20beadb96cf97fbfc5487873f8ef2ed11eeb3d",
+    "player_match_val_scores.csv": "bff5c41473116a2248fd9a3c68b62807886dad070771e0e68194f2de7f5e8273"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 18:42:10",
+    "elimination_mlp.weights.h5": "2026-11-11 20:41:46",
+    "random_forest.joblib": "2026-11-11 20:41:49",
+    "frozen_params.json": "2026-11-11 20:41:50",
+    "result.json": "2026-11-11 20:41:50",
+    "stage1_done.json": "2026-11-11 20:39:37",
+    "player_match_val_scores.csv": "2026-11-11 20:41:50"
+   },
+   "checks_ok": true
+  },
+  "seed73/tcn_w48_full": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed73/tcn_w48_full",
+   "model": "tcn",
+   "win": 48,
+   "feat": "full",
+   "seed": 73,
+   "n_features": 8,
+   "elim_threshold": 0.4677676260471344,
+   "pm_threshold_val": 0.789218676635023,
+   "resumes_at_epoch": [],
+   "epochs": 53,
+   "best_epoch": 3,
+   "sha256": {
+    "stage1_best.weights.h5": "d54d63818da1974f5556771b84dd377f8cf54484515bf01c4dc944238acb3997",
+    "elimination_mlp.weights.h5": "f43bb701b9f8d9bd4978fa2572dc0fa26894bc0b012176e072a59c46d3e9518a",
+    "random_forest.joblib": "3a7b93b73c85a2a7d16de9f217d7a590e3e4ac27491165c375da7782ac53d19f",
+    "frozen_params.json": "ea8023200596f5aa7dde5a31a6ed0c88428fd4992bfc4a5632f2cddd7c69869e",
+    "result.json": "ee9525d958a6a13dd74587f241e6538bc41d962d72a6e49ce7b7d73ff6385075",
+    "stage1_done.json": "59070147ec8272fee6835ec2c641d2df5b158e90e1877d05464960a39bfb655b",
+    "player_match_val_scores.csv": "a7e268471ffd2d430caf4e975f369dc741ede448f2dab0f6ec7030d793efafb4"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 20:46:00",
+    "elimination_mlp.weights.h5": "2026-11-11 21:44:19",
+    "random_forest.joblib": "2026-11-11 21:44:21",
+    "frozen_params.json": "2026-11-11 21:44:21",
+    "result.json": "2026-11-11 21:44:21",
+    "stage1_done.json": "2026-11-11 21:42:20",
+    "player_match_val_scores.csv": "2026-11-11 21:44:21"
+   },
+   "checks_ok": true
+  },
+  "seed73/tcn_w48_reduced": {
+   "dir": "/content/drive/MyDrive/XGuardian_runs/study1_runs/seed73/tcn_w48_reduced",
+   "model": "tcn",
+   "win": 48,
+   "feat": "reduced",
+   "seed": 73,
+   "n_features": 6,
+   "elim_threshold": 0.47137144207954407,
+   "pm_threshold_val": 0.7250199655683623,
+   "resumes_at_epoch": [],
+   "epochs": 51,
+   "best_epoch": 1,
+   "sha256": {
+    "stage1_best.weights.h5": "96265c6c359c47c408906816b5da04c2ac21f4709576715d2b5cda1aca71db2b",
+    "elimination_mlp.weights.h5": "d71639ef19cda9a93779c7f2899aec85885bc900487944e68ee9472ec1cb68d5",
+    "random_forest.joblib": "4222909f8f3cb9b02c6e90e035d7d5c316d4e9d2f2efef42efffdb8ebe15c20e",
+    "frozen_params.json": "842e29789708524e84d036b5e1dceef202c09276eab4f2c3116b92d373c6ce3d",
+    "result.json": "1ab755c372cf5fa27c0ff9f13b7d9c928de77ea2dc55c23c1da5ad63e454de2e",
+    "stage1_done.json": "358bc16b5a276cfeabb896d77d23eac4cea1dff65af84882e69053226fcc858c",
+    "player_match_val_scores.csv": "6cf84bd05569e281908c04a234f8364d03bcbf198e697ec46f885407fd746e18"
+   },
+   "mtime_utc": {
+    "stage1_best.weights.h5": "2026-11-11 21:45:47",
+    "elimination_mlp.weights.h5": "2026-11-11 22:43:02",
+    "random_forest.joblib": "2026-11-11 22:43:05",
+    "frozen_params.json": "2026-11-11 22:43:05",
+    "result.json": "2026-11-11 22:43:05",
+    "stage1_done.json": "2026-11-11 22:41:47",
+    "player_match_val_scores.csv": "2026-11-11 22:43:05"
+   },
+   "checks_ok": true
+  }
+ },
+ "launch_info": {
+  "launch_info_20261110_040404.json": {
+   "command": "python study1_v3/run_queue.py inputs_seed17 study1_runs study1_v3/study1_pipeline.py --deterministic",
+   "pipeline_sha12": "aecb40867548",
+   "queue_sha12": "a61ebb09274d",
+   "gpu": "Tesla T4, 580.82.07",
+   "settings": "deterministic, split seed 17, training seeds 17/42/73, TCN dilations 1,2,4, patience 50, validation-only thresholds, test never read"
+  }
+ }
+}

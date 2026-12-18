@@ -1,0 +1,28 @@
+{
+ "elim_threshold": 0.3829615116119385,
+ "pm_threshold_val": 0.36876126435422896,
+ "seed": 42,
+ "features_rf": [
+  "binary_true_avg",
+  "binary_false_avg",
+  "original_prediction_avg"
+ ],
+ "protocol_sha": "fbea7ebf60b101ff",
+ "fingerprints": {
+  "numeric_train": "b5a077eb4c3f1a76",
+  "numeric_val": "f5a3582c55e84060",
+  "text_all": "bc57d250b519da7c",
+  "n_train": 22156,
+  "n_val": 5047,
+  "fire_threshold": 1.7785751819610596,
+  "protocol_sha": "fbea7ebf60b101ff"
+ },
+ "code_sha256_16": {
+  "stage2_lib.py": "9f962e3cec5e12d2",
+  "stage2_train.py": "2b8ec24b0f26ea7e"
+ },
+ "train_only_statistics": {
+  "scale_pos_weight": 2.8639693058946634,
+  "source": "train windows"
+ }
+}

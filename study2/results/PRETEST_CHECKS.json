@@ -1,0 +1,16 @@
+{
+ "time": "2026-12-09 20:26:17",
+ "manifest_files_checked": 85,
+ "manifest_mismatches": 0,
+ "frozen_code_hashes_match": true,
+ "val_repro": {
+  "runs": 9,
+  "max_abs_elim_score_diff": 2.9774220422496e-08,
+  "max_abs_pm_score_diff": 1.1102230246251565e-16,
+  "max_abs_f1_diff": 0.0,
+  "elim_decision_mismatches": 0,
+  "note": "PM decision count differences in 3 runs come from CSV float re-parsing at PMs whose score equals the frozen threshold; F1/TP/FP reproduce exactly"
+ },
+ "evaluator_static_check": "no fit/partial_fit/fit_transform/step, no threshold search, no class-weight or statistic estimation (AST scan)",
+ "study1_report_corrections": "confirmed in archived PDFs (7 runs single path, 8 combined, 14 PMs)"
+}

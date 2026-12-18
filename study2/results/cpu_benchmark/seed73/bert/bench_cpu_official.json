@@ -1,0 +1,213 @@
+{
+ "what": "CPU inference only (no training). Starts from STANDARDIZED windows. Validation partition only, all complete player-matches.",
+ "benchmark_family": "Study 2, aligned with Study 1 v4.1.0",
+ "script_version": "2.0.0-stage2",
+ "model": "bert",
+ "run": "/content/drive/MyDrive/XGuardian_runs/study2/study2_bench_root_v1/seed73/bert",
+ "inputs": "/content/drive/MyDrive/XGuardian_runs/inputs_seed17/w96_full",
+ "smoke_test_subset": false,
+ "stages": [
+  "summary_generation",
+  "text_serialization",
+  "tokenization",
+  "model_inference",
+  "player_match_aggregation",
+  "random_forest"
+ ],
+ "units": "milliseconds unless the key says otherwise",
+ "settings": {
+  "threads": 1,
+  "batch": "1 elimination per call",
+  "warmup_eliminations_and_rf_calls": 20,
+  "timed_repetitions_full_pass": 1,
+  "extra_repetitions_subset": 4,
+  "timer": "time.perf_counter_ns",
+  "per_item_value": "median over repetitions"
+ },
+ "workload": {
+  "elimination_ids_sha256_16": "7ff72371412912e7",
+  "player_match_list_sha256_16": "5d62249407396f49",
+  "id_columns": [
+   "elim",
+   "steamid",
+   "kill_num",
+   "match_id",
+   "label"
+  ],
+  "n_player_matches": 820,
+  "n_eliminations": 5047,
+  "eliminations_per_player_match": {
+   "mean": 6.154878048780488,
+   "median": 4.0,
+   "min": 1,
+   "max": 43
+  }
+ },
+ "latency_per_elimination_ms": {
+  "mean": 415.53647605567664,
+  "median": 372.389759,
+  "p95": 576.3236644,
+  "min": 347.351218,
+  "max": 1320.829034
+ },
+ "latency_per_elimination_model_only_ms": {
+  "mean": 413.8285937453933,
+  "median": 370.805899,
+  "p95": 574.0737924,
+  "min": 345.917013,
+  "max": 1314.670251
+ },
+ "latency_per_elimination_stage_mean_ms": {
+  "summary_generation": 0.5070773473350506,
+  "text_serialization": 0.054552605508222704,
+  "tokenization": 1.1462523574400634,
+  "model_inference": 413.8285937453933
+ },
+ "latency_per_player_match_total_ms": {
+  "mean": 2566.1106332,
+  "median": 1496.7188820000001,
+  "p95": 10490.019975199999,
+  "min": 360.65698100000003,
+  "max": 17613.414376999994
+ },
+ "latency_per_player_match_stage_mean_ms": {
+  "summary_generation": 3.1209992341463413,
+  "text_serialization": 0.33576463414634145,
+  "tokenization": 7.055043473170732,
+  "model_inference": 2547.06452760122,
+  "player_match_aggregation": 0.12124962560975609,
+  "random_forest": 8.413048631707316
+ },
+ "latency_per_player_match_stage_share": {
+  "summary_generation": 0.0012162372088589113,
+  "text_serialization": 0.00013084573587836122,
+  "tokenization": 0.002749313837795422,
+  "model_inference": 0.9925778314651115,
+  "player_match_aggregation": 4.7250350020394474e-05,
+  "random_forest": 0.0032785214023356617
+ },
+ "player_match_total_vs_n_eliminations_fit": {
+  "slope_ms_per_elimination": 411.84760093085987,
+  "intercept_ms_fixed": 31.238874787743942,
+  "r2": 0.9870288116736189
+ },
+ "decision_latency_after_last_elimination_ms": {
+  "mean": 427.456005197561,
+  "median": 379.320148,
+  "p95": 589.0099242499999,
+  "min": 356.42340099999996,
+  "max": 952.2342639999999
+ },
+ "throughput": {
+  "eliminations_per_s": 2.4065276037668775,
+  "player_matches_per_s": 0.3896948116975676
+ },
+ "repetition_spread": {
+  "total_s_per_pass": [
+   2104.210719224
+  ],
+  "wall_s_per_pass": [
+   2104.75822697
+  ],
+  "cv_of_pass_totals": 0.0
+ },
+ "subset_repetitions": {
+  "n_pm": 50,
+  "repetitions": 4,
+  "median_ms_per_elimination_by_rep": [
+   370.57786,
+   372.14883050000003,
+   371.9247835,
+   374.128627
+  ],
+  "cv_of_rep_medians": 0.0034062618801675303
+ },
+ "model_size": {
+  "parameters_or_trees": 66955010,
+  "model_file_mb": 267.862,
+  "random_forest_file_mb": 0.247
+ },
+ "memory_mb": {
+  "rss_after_imports": 403.0,
+  "rss_after_model_and_data_load": 800.05078125,
+  "rss_after_warmup": 822.875,
+  "rss_end": 841.515625,
+  "peak_rss_hwm": 1033.76171875,
+  "delta_load_over_imports": 397.05078125,
+  "delta_peak_over_imports": 630.76171875
+ },
+ "machine_drift": {
+  "calibration_ms_before": 44.723298,
+  "calibration_ms_after": 45.469295,
+  "calibration_ratio_after_over_before": 1.016680277022504,
+  "cpu_steal_fraction_per_pass": [
+   0.00029296386540811294
+  ]
+ },
+ "checks": {
+  "n_compared": 820,
+  "max_abs_rf_score_diff_vs_saved": 0.23959610324268277,
+  "n_pm_score_diff_gt_1e-3": 1,
+  "n_pm_decision_mismatch_vs_saved": 1,
+  "repetitions_identical": true,
+  "unit_selftest_sleep20ms_median_ms": 20.179919,
+  "sum_of_stage_times_over_wall_clock": [
+   0.9997398714308444
+  ]
+ },
+ "frozen": {
+  "elim_threshold": 0.4446406960487366,
+  "pm_threshold_val": 0.7788824991416015,
+  "fire_threshold": 1.7785751819610596
+ },
+ "hashes_sha256_16": {
+  "model": "c2052c147f3078e0",
+  "rf": "c752de580981eced",
+  "bench_stage2.py": "c8085f132268df5e"
+ },
+ "env": {
+  "cpu": {
+   "model_name": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+   "flags_avx2": true,
+   "flags_avx512f": false,
+   "mhz_first_core": "2200.158"
+  },
+  "kernel": "6.6.159+",
+  "python": "3.13.18",
+  "cpu_count_os": 2,
+  "cpus_allowed": 1,
+  "pinned_core": 0,
+  "cgroup_cpu_max": "max 100000",
+  "cgroup_memory_max": "max",
+  "loadavg_start": [
+   1.4072265625,
+   1.50830078125,
+   1.55712890625
+  ],
+  "threads": {
+   "requested": 1,
+   "torch": 1,
+   "env": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+   },
+   "threadpoolctl_loaded": true,
+   "rf_n_jobs": 1
+  },
+  "gpu_visible": false,
+  "versions": {
+   "torch": "2.14.1+cpu",
+   "transformers": "5.24.1",
+   "tokenizers": "0.23.3",
+   "xgboost": "3.4.1",
+   "scikit-learn": "1.6.1",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3",
+   "joblib": "1.6.0",
+   "scipy": "1.16.3",
+   "threadpoolctl": "3.8.0"
+  },
+  "timestamp_utc": "2026-12-18 18:19:27"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "model": "lr",
+ "seed": 73,
+ "part": "val",
+ "elim_threshold_frozen": 0.4708984413438691,
+ "pm_threshold_frozen": 0.6931890853428739,
+ "pm_metrics": {
+  "tn": 691,
+  "fp": 77,
+  "fn": 21,
+  "tp": 31,
+  "f1_cheat": 0.3875,
+  "precision": 0.28703703703703703,
+  "recall": 0.5961538461538461,
+  "fpr": 0.10026041666666667,
+  "accuracy": 0.8804878048780488,
+  "f1_weighted": 0.8991413974950561,
+  "ap": 0.2613059152997409,
+  "auc": 0.8468424479166666,
+  "n_pm": 820,
+  "n_cheat_pm": 52
+ },
+ "elim_auc": 0.6397293757691396,
+ "elim_ap": 0.33066866807761425,
+ "n_windows": 5047,
+ "device": "cuda",
+ "repro": {
+  "max_abs_elim_score_diff": 2.9774220422496e-08,
+  "max_abs_pm_score_diff": 1.1102230246251565e-16,
+  "n_pm_decision_mismatch": 0,
+  "n_elim_decision_mismatch": 0
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "model": "lr",
+ "seed": 42,
+ "protocol_sha": "fbea7ebf60b101ff",
+ "elim_threshold": 0.4708984413438691,
+ "pm_threshold_val": 0.7553691308139264,
+ "n_player_match": {
+  "train": 3843,
+  "val": 820
+ },
+ "val_elim_auc": 0.6397293757691396,
+ "val_elim_ap": 0.33066866807761425,
+ "train_elim_auc": 0.6698848318994269,
+ "train_default": {
+  "f1": 0.32948421862971516,
+  "precision": 0.20400381315538607,
+  "recall": 0.856,
+  "fpr": 0.23239632618981354,
+  "accuracy": 0.7733541504033308,
+  "ap": 0.41842847698628255,
+  "tn_fp_fn_tp": [
+   2758,
+   835,
+   36,
+   214
+  ]
+ },
+ "val_default_0.5": {
+  "f1": 0.2809364548494983,
+  "precision": 0.1700404858299595,
+  "recall": 0.8076923076923077,
+  "fpr": 0.2669270833333333,
+  "accuracy": 0.7378048780487805,
+  "ap": 0.2706748658648034,
+  "tn_fp_fn_tp": [
+   563,
+   205,
+   10,
+   42
+  ]
+ },
+ "val_tuned_threshold": {
+  "f1": 0.3669724770642202,
+  "precision": 0.3508771929824561,
+  "recall": 0.38461538461538464,
+  "fpr": 0.048177083333333336,
+  "accuracy": 0.9158536585365854,
+  "ap": 0.2706748658648034,
+  "tn_fp_fn_tp": [
+   731,
+   37,
+   32,
+   20
+  ]
+ },
+ "history": {
+  "n_iter": [
+   54
+  ],
+  "max_iter": 5000,
+  "converged": true
+ },
+ "timing_s": {
+  "total_s": 1.006697177886963
+ },
+ "train_only_statistics": {
+  "scaler_mean_sha": "2818414b80ff4671",
+  "class_weight": "balanced (train windows)",
+  "n_train_windows": 22156
+ },
+ "smoke": false
+}

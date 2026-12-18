@@ -1,0 +1,104 @@
+{
+ "model": "bert",
+ "seed": 42,
+ "protocol_sha": "fbea7ebf60b101ff",
+ "elim_threshold": 0.4072685241699219,
+ "pm_threshold_val": 0.6869322561463317,
+ "n_player_match": {
+  "train": 3843,
+  "val": 820
+ },
+ "val_elim_auc": 0.6418909999487602,
+ "val_elim_ap": 0.3288311832931802,
+ "train_elim_auc": 0.6714517353323701,
+ "train_default": {
+  "f1": 0.359349593495935,
+  "precision": 0.22551020408163266,
+  "recall": 0.884,
+  "fpr": 0.21124408572223768,
+  "accuracy": 0.794951860525631,
+  "ap": 0.4085761236750281,
+  "tn_fp_fn_tp": [
+   2834,
+   759,
+   29,
+   221
+  ]
+ },
+ "val_default_0.5": {
+  "f1": 0.303886925795053,
+  "precision": 0.18614718614718614,
+  "recall": 0.8269230769230769,
+  "fpr": 0.24479166666666666,
+  "accuracy": 0.7597560975609756,
+  "ap": 0.2689915041558453,
+  "tn_fp_fn_tp": [
+   580,
+   188,
+   9,
+   43
+  ]
+ },
+ "val_tuned_threshold": {
+  "f1": 0.41134751773049644,
+  "precision": 0.3258426966292135,
+  "recall": 0.5576923076923077,
+  "fpr": 0.078125,
+  "accuracy": 0.8987804878048781,
+  "ap": 0.2689915041558453,
+  "tn_fp_fn_tp": [
+   708,
+   60,
+   23,
+   29
+  ]
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss_mean": 0.6941485866742875,
+   "val_elim_f1_max_over_thr": 0.38364042772027024,
+   "seconds": 488.59073781967163
+  },
+  {
+   "epoch": 2,
+   "train_loss_mean": 0.6929709181028153,
+   "val_elim_f1_max_over_thr": 0.41706313008471835,
+   "seconds": 489.21255350112915
+  },
+  {
+   "epoch": 3,
+   "train_loss_mean": 0.6555804218411015,
+   "val_elim_f1_max_over_thr": 0.4287250862538496,
+   "seconds": 491.58186626434326
+  },
+  {
+   "epoch": 4,
+   "train_loss_mean": 0.6490983393218113,
+   "val_elim_f1_max_over_thr": 0.4304363467003649,
+   "seconds": 490.3151776790619
+  }
+ ],
+ "timing_s": {
+  "total_s": 2201.8474237918854
+ },
+ "best_epoch": 4,
+ "best_val_elim_f1": 0.4304363467003649,
+ "train_only_statistics": {
+  "class_weights_train_windows": [
+   0.6745828766289125,
+   1.9319846529473317
+  ],
+  "source": "train windows"
+ },
+ "device": "cuda",
+ "gpu": "Tesla T4",
+ "torch": "2.14.1+cu130",
+ "tokens_all_texts": {
+  "max": 230,
+  "mean": 225.73822740138957,
+  "n_over_256": 0,
+  "n_texts": 27203
+ },
+ "smoke": false
+}

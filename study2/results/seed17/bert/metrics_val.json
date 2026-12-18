@@ -1,0 +1,33 @@
+{
+ "model": "bert",
+ "seed": 17,
+ "part": "val",
+ "elim_threshold_frozen": 0.42306843400001526,
+ "pm_threshold_frozen": 0.8039375457190812,
+ "pm_metrics": {
+  "tn": 733,
+  "fp": 35,
+  "fn": 24,
+  "tp": 28,
+  "f1_cheat": 0.48695652173913045,
+  "precision": 0.4444444444444444,
+  "recall": 0.5384615384615384,
+  "fpr": 0.045572916666666664,
+  "accuracy": 0.9280487804878049,
+  "f1_weighted": 0.9312304295673035,
+  "ap": 0.35127889288666125,
+  "auc": 0.8820362580128205,
+  "n_pm": 820,
+  "n_cheat_pm": 52
+ },
+ "elim_auc": 0.6457521132069245,
+ "elim_ap": 0.3263238453148277,
+ "n_windows": 5047,
+ "device": "cuda",
+ "repro": {
+  "max_abs_elim_score_diff": 0.0,
+  "max_abs_pm_score_diff": 1.1102230246251565e-16,
+  "n_pm_decision_mismatch": 0,
+  "n_elim_decision_mismatch": 0
+ }
+}

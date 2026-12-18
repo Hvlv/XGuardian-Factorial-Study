@@ -1,0 +1,9 @@
+{
+ "time": "2026-12-09 20:17:09",
+ "correction": "FROZEN.json field load_asserts_train_val_only=false came from a wrong string match in my check; it is not evidence of test access.",
+ "load_refuses_test_at_runtime": "load(test) refused: AssertionError",
+ "source_lines_mentioning_test": [
+  "ap.add_argument('--models', default='lr,xgb,bert'); ap.add_argument('--smoke', action='store_true', help='SMOK",
+  "Only the train and validation partitions can be loaded here. The test partition is never read by this file.\"\"\""
+ ]
+}
