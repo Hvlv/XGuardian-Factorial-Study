@@ -15,7 +15,7 @@ It contains the scripts we ran and the saved numerical results behind every tabl
 | `study2/code/` | Frozen Study 2 code (LR, XGBoost, DistilBERT), evaluator, bootstrap, CPU benchmark |
 | `study2/results/` | Per-seed `result.json`, validation and test metrics, freeze files, bootstrap, CPU benchmark JSONs |
 | `supplementary/` | ABC original-partition queue and recovery scripts |
-| `results/` | CSV tables for Study 1, Study 2, ABC and the aggregation control; per-run Study 1 artifacts (`result.json`, `frozen_params.json`, CPU benchmark) |
+| `results/` | CSV tables for Study 1, Study 2, ABC and the aggregation control; per-run Study 1 artifacts packed in `results/study1/run_artifacts.zip` (`result.json`, `frozen_params.json`, CPU benchmark) and `test_eval_json.zip` (held-out evaluation JSON per run) |
 | `figures/` | Figures 2 and 3 of the manuscript (PDF and PNG) |
 | `docs/verification_report.md` | Verification of the final tables against the saved artifacts, with flagged inconsistencies |
 
