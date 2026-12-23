@@ -1,0 +1,11 @@
+{
+ "n_players": 1814,
+ "B": 2000,
+ "seed": 20261214,
+ "player_matches_per_config": {
+  "GRU96full": 1881,
+  "TCN96full": 1881,
+  "TCN48full": 1881,
+  "TCN48reduced": 1881
+ }
+}
