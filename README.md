@@ -14,9 +14,9 @@ It contains the scripts we ran and the saved numerical results behind every tabl
 | `study1/analysis/` | Factorial OLS, bootstrap and Pareto analysis (`analysis.py`) and figure script (`figs.py`) |
 | `study2/code/` | Frozen Study 2 code (LR, XGBoost, DistilBERT), evaluator, bootstrap, CPU benchmark |
 | `study2/results/` | Per-seed `result.json`, validation and test metrics, freeze files, bootstrap, CPU benchmark JSONs |
-| `supplementary/` | ABC original-partition queue and recovery scripts |
-| `results/` | CSV tables for Study 1, Study 2, ABC and the aggregation control; per-run Study 1 artifacts packed in `results/study1/run_artifacts.zip` (`result.json`, `frozen_params.json`, CPU benchmark) and `test_eval_json.zip` (held-out evaluation JSON per run) |
-| `figures/` | Figures 2 and 3 of the manuscript (PDF and PNG) |
+| `supplementary/abc/` | ABC original-partition evaluation: `code/` (queue, recovery, frozen test evaluation `abc_test_eval.py` and its pre-amendment version `abc_test_eval_frozen_original.py`, analysis + player-cluster bootstrap `abc_test_analyze.py`, wrapper `ref_repro_queue.py` for the reference replications), `eval/` (test freeze with 27 input hashes, freeze amendment, test-access log, verification and run logs), `protocol_frozen.json` |
+| `results/` | CSV tables for Study 1, Study 2, ABC (`results/abc/`, raw analysis outputs incl. bootstrap CSVs in `raw_analysis/`) and the aggregation control (`results/aggregation_control/`, frozen protocol, validation thresholds and strata in `frozen/`); per-run Study 1 artifacts packed in `results/study1/run_artifacts.zip` (`result.json`, `frozen_params.json`, CPU benchmark) and `test_eval_json.zip` (held-out evaluation JSON per run) |
+| `figures/` | Figures 2 and 3 of the manuscript (PDF and PNG) and `make_figures.py`, a standalone script that redraws both from `results/study1/` CSVs (plain matplotlib; sizes within about 2% of the shipped figures, not pixel-identical) |
 | `docs/verification_report.md` | Verification of the final tables against the saved artifacts, with flagged inconsistencies |
 
 ## Key facts
@@ -34,8 +34,11 @@ Exact bit-for-bit repetition of GPU training is not expected.
 
 ## Known gaps
 
-- The ABC evaluation, aggregation-control and ABC bootstrap scripts are not yet included; only their result tables are (`results/abc`, `results/aggregation_control`).
-- Figure-generation code for the two manuscript figures is not included as a standalone script.
+- **Aggregation control:** there is no standalone script. Only its frozen protocol, validation thresholds, elimination-count strata and result tables are included (`results/aggregation_control/`). No driver script for it was found in the project archive.
+- Split construction scripts (`build_split.py`, `check_windows.py`) and the data preparation steps are not included; the split itself needs the restricted dataset (see `DATA.md`).
+- Cloud-side analysis cells that produced some derived CSVs in `results/` (ABC clean tables, Study 2 summaries) are not included as scripts; the underlying raw outputs and the checksums are.
+- The reference replications of the authors' recipe (`ref_repro_queue.py`) are included only as the wrapper; the authors' scripts must be obtained from their Zenodo record.
+- Training library versions for Study 2 LR/XGBoost/DistilBERT were not recorded.
 - No license is set yet.
 
 ## Citation
