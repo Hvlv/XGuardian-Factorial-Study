@@ -1,0 +1,46 @@
+{
+ "data": {
+  "test": "match_test.csv (set C), not read in this cell",
+  "train": "match_train.csv (set A)",
+  "val": "match_val.csv (set B)"
+ },
+ "exploratory": true,
+ "feature_sets": {
+  "a": [
+   "binary_true_avg",
+   "binary_false_avg",
+   "original_prediction_avg"
+  ],
+  "o": [
+   "original_prediction_avg"
+  ]
+ },
+ "label": "isCheater",
+ "metrics": [
+  "cheat precision",
+  "cheat recall",
+  "cheat F1",
+  "accuracy",
+  "weighted F1",
+  "FPR=FP/(FP+TN)",
+  "confusion matrix"
+ ],
+ "no_use_of_test_for_ABC_aggregation_rule": true,
+ "primary_seed": 17,
+ "rf": {
+  "class_weight": "balanced",
+  "criterion": "gini",
+  "max_features": "sqrt",
+  "min_samples_leaf": 100,
+  "min_samples_split": 10,
+  "n_estimators": 100
+ },
+ "rule_D": "p1>0.5 (equals RF.predict)",
+ "rule_V": "threshold = first argmax of F1 over precision_recall_curve on validation p1 of the SAME fitted forest; predict p1>=thr",
+ "same_forest_for_D_and_V": true,
+ "seeds": [
+  17,
+  42,
+  73
+ ]
+}
