@@ -1,0 +1,320 @@
+{
+ "frozen_at_utc": "2026-12-14 12:36:55",
+ "verify_all_pass": true,
+ "runs": {
+  "seed17_gru_w96_full": {
+   "sha256": {
+    "stage1_best.weights.h5": "1e1fe9c9236f0b18b8dd564f31611b310b0e9535c98a4aa0a049fa8d9b8f8774",
+    "elimination_mlp.weights.h5": "2c41285babe47798d8a8ad9e3cc53ef3687e809769f6d6c7b0ba6e12f6653605",
+    "random_forest.joblib": "2ebd6acf4a746c1d6d599b50d3ea167fb400b63c34ee440ce5ab83f24bcdf173",
+    "frozen_params.json": "e6274c46f3ee18e7c0ee20ab71a84a240e6f0cd106c9c9dea166c782193b8046",
+    "result.json": "38ab477f3a082ed37d3f2e58967c1ecbf44549b717c4b81e9019b53c137c5f27",
+    "player_match_val_scores.csv": "aa22c14d2580adc2f52023b4388adbfa22b629a3b5a5733f65b98f56ed155ae6",
+    "stage1_done.json": "b3019e114f099974281c7ef57815f0a7e21d1f382b69f1ca41a1b2134a7252cf",
+    "random_forest_1feature.joblib": "de96bfe143e35738c2b473a1708d136d451277f2b6b6b14b02d928d360c51286"
+   },
+   "elim_threshold": 0.3272436261177063,
+   "pm_threshold_val": 0.8223519512857059,
+   "verify_max_abs_val_score_diff": 9.80118763926896e-17
+  },
+  "seed17_tcn_w96_full": {
+   "sha256": {
+    "stage1_best.weights.h5": "d6796ced8b9ae4c720fd0642422d4b2167ba02900b018dd826cd4bef0e054551",
+    "elimination_mlp.weights.h5": "e96a0dce5ea6a5a88699cfa259cf31470bb0d850a0ee6baf593c3780c113077d",
+    "random_forest.joblib": "b7ea14c46d670c17abebca32d85d819ba103f1627d7cfdac5e823a2659d63610",
+    "frozen_params.json": "af0393f4fc5d7ca8d063da1546705c0a4ce061fcf1b7b76a867bc81ecbad7e7f",
+    "result.json": "6b35d98e0128ce44b5e9c6270dee684672c463a8d8327693dcc4dd9a54e7ce43",
+    "player_match_val_scores.csv": "fd9db54e6291bd1c43aa3b94e059bcdf6b0c8f15ba4181fcf978520544358865",
+    "stage1_done.json": "eb4a4873deb6bd83597bbb26092e5a40afda4739630658556b96298c23b26d3b",
+    "random_forest_1feature.joblib": "9a7ac35667b0b9f64e373f052edaa6c3143d9eaf037513bd844a330c6b5a8628"
+   },
+   "elim_threshold": 0.4219774007797241,
+   "pm_threshold_val": 0.8041338025094429,
+   "verify_max_abs_val_score_diff": 9.71445146547012e-17
+  },
+  "seed17_tcn_w48_full": {
+   "sha256": {
+    "stage1_best.weights.h5": "f76bf962b5c94c24b157900da4a008908daa5bad346d07a43b2bc4909ee66ceb",
+    "elimination_mlp.weights.h5": "71561d71344d6ca99f7d77f87e366e1ce01749af3053e9a42ab24a6d02c0b0ab",
+    "random_forest.joblib": "adc226ae3cf4adaa3f651971f22f0c9f0fe26bcedd51738493a909fd43ed6103",
+    "frozen_params.json": "b80ca50965741dd80438af9b61dccadfe3cf816f72db8397ab32e2c537d6dedf",
+    "result.json": "08471ae6bbb2568d6782b274a235dbf398241d6733a2b74ce4a657ede6512cf9",
+    "player_match_val_scores.csv": "9de07752b8a7e43e47dd0deec82827a9dbd1fabcc1dffc0ef25756c4debd72c7",
+    "stage1_done.json": "a51b2ff297fb7812871af748b7f0bac1bd783c209cbff700bba79646b88776c5",
+    "random_forest_1feature.joblib": "e6869c334ca6f8a57bd0d140ed3617d7dc6c91855bf81ced75ab0d6501c6286d"
+   },
+   "elim_threshold": 0.4511875510215759,
+   "pm_threshold_val": 0.8660342174374914,
+   "verify_max_abs_val_score_diff": 8.326672684688674e-17
+  },
+  "seed17_tcn_w48_reduced": {
+   "sha256": {
+    "stage1_best.weights.h5": "91605ed944e13254ba02ebd068628e477ca3243152f1876d9d5b571ece4c8fd3",
+    "elimination_mlp.weights.h5": "65cf691d1815d0c0d7ba19d98ff3403f15fef5d44a7a52d94869bdc0d52bc904",
+    "random_forest.joblib": "a870bcfd5fe0f4ffdf57b4dfc934a958302db7b02e8474d01ffbbf9ca16eb110",
+    "frozen_params.json": "1c4de85cf8ff6cc9c5b39fec2f022d41d8456a214b37f91264b613b673915365",
+    "result.json": "6b3c7377026a9308879072f8fd102375a6f1bd3741f1b0c347001f383b7c928b",
+    "player_match_val_scores.csv": "cb33c61c9590b4f1cb4fc9c3e3cf685c9d02e2c3db74c2a10c41d26ee3f67d73",
+    "stage1_done.json": "b72021887d2804790c525255306c8ce14db3a11f906b392d6b3b6d7d586ec1e7",
+    "random_forest_1feature.joblib": "5967f1f1bcbe843711d40673f97d03747f8482ca9631873dafc8bd236df89865"
+   },
+   "elim_threshold": 0.46830737590789795,
+   "pm_threshold_val": 0.8020450636953288,
+   "verify_max_abs_val_score_diff": 8.326672684688674e-17
+  },
+  "seed42_gru_w96_full": {
+   "sha256": {
+    "stage1_best.weights.h5": "125bce2457fc2404133e567167d3ef779fe31413dbb97713245cae6874f81c8d",
+    "elimination_mlp.weights.h5": "e0782eae2b551d64f91f2630dc4e12486ef84c23f63fc1cc04926ac7aca1119d",
+    "random_forest.joblib": "3d1eb2f279024ddb008dc4a18ee28f62a02a1fef42e3f915ea70fb01816b4475",
+    "frozen_params.json": "da9f24ed8e601b945a59f93f1cb69fd36289f05f4ef1ba6fddbc1856fdbc55e7",
+    "result.json": "6b56f2857bec49f723aa6cd0ffbb11292d896a0ececcc120f80c088cf0655506",
+    "player_match_val_scores.csv": "68387909842480472ece36f2a8e97b1fc9204cc601e293a63febbfebabef26e4",
+    "stage1_done.json": "8b75e2a2b9b786d8c0fa408a772be0e93730f84764bb5b383e2f358c165f40ec",
+    "random_forest_1feature.joblib": "b9bc13a6440a1a5cb6c1341be951acb918ddba663cd70ef1bd1bfdfb81d39e6d"
+   },
+   "elim_threshold": 0.28947222232818604,
+   "pm_threshold_val": 0.785035164518244,
+   "verify_max_abs_val_score_diff": 9.71445146547012e-17
+  },
+  "seed42_tcn_w96_full": {
+   "sha256": {
+    "stage1_best.weights.h5": "12cbab47684617f182c5c116b7da014e2125b6f931dbd904396825570b565c5c",
+    "elimination_mlp.weights.h5": "a23770013c2d6e4fd94a60ec02e554507798a29ff187eb52135e673c9862285e",
+    "random_forest.joblib": "2e9a09a15ea44b6b2109bcb90c274f34dd593a20b6eed6b306ad52759ed39dda",
+    "frozen_params.json": "b1d66b5199e2fbdc61c902df0166cf0b11dedc59b03e5591903329f918a4663d",
+    "result.json": "1144b02b395aa2bcf24390b8096fc0395bf39a9acfb3536861738c4784ee88f7",
+    "player_match_val_scores.csv": "7dfe19b87bf807673ce0ae90094a4cda70e805641cc9edd4b67ea5616db0525f",
+    "stage1_done.json": "2578013eb060222ab013c73b7707b1490ed8df17f12f6bc9005c6b8979ac3ae0",
+    "random_forest_1feature.joblib": "1aa49e05cf204d523d25ff3af8fab194661e45dddf81271e480f6f0994bf5d7a"
+   },
+   "elim_threshold": 0.38928520679473877,
+   "pm_threshold_val": 0.8470377811034768,
+   "verify_max_abs_val_score_diff": 1.1102230246251565e-16
+  },
+  "seed42_tcn_w48_full": {
+   "sha256": {
+    "stage1_best.weights.h5": "d06621d7cc6915b6eb3dd019a3fb18524968587b802f1537bec3433d20fea9fc",
+    "elimination_mlp.weights.h5": "f45e1f626fac7f0cc7ca8417fc45878c017b94b243983d8d6225d77532266380",
+    "random_forest.joblib": "ef35f9c4d59391935af57b26c9c980508dc877c9d33721fa92d97a7c97bee36a",
+    "frozen_params.json": "d8b61ac87700a5c80373f257ddd3ccbc92095128f1ec704f3a778aba8addb972",
+    "result.json": "5137aeb274f206bb8e5199e5557983e5fc7a9bd15675b9cf4e5d4cf22a9690d1",
+    "player_match_val_scores.csv": "9b7148a1da47fe0b9e31a21f8eccc2c03754cfe7cc0abafb46c3c60fc5113581",
+    "stage1_done.json": "edea17f3b8492c2438f38561b1a2ca17a667be5967edc29bbc7035df5ff74180",
+    "random_forest_1feature.joblib": "7f96bca17d87029439e5f8bd26191f8d8c06ea244cb36b3ab6d5ffcb8a970d2d"
+   },
+   "elim_threshold": 0.4252685606479645,
+   "pm_threshold_val": 0.8567092812665902,
+   "verify_max_abs_val_score_diff": 9.367506770274758e-17
+  },
+  "seed42_tcn_w48_reduced": {
+   "sha256": {
+    "stage1_best.weights.h5": "a11206bcbcd34eef9a2175f3fccdd9a6f419cce9114c5d432af7741679279207",
+    "elimination_mlp.weights.h5": "e6a62da48ab867821eddafec5d087f7d9f8d36fab0a8a3a8d3875b72e52c63cd",
+    "random_forest.joblib": "f361c3f3f407d710f5865e2a9c0b05333cdf2fead0227c044c3af39c9d5b355a",
+    "frozen_params.json": "12c36e37bf6e60d987ed83d675586e588f5642b3492c46e1b0a5862a2a82ff5f",
+    "result.json": "82d44c7dac5f3a4bad78c5f96bb8d54293c9c43763d8c5c4451536d68e530f74",
+    "player_match_val_scores.csv": "2bb4529d94180a38f39e785e5751290982882bdda4df231f415c8aaf2f779bd0",
+    "stage1_done.json": "2ea641a2be225a9cf45bff532f258508f13b525a0e9c5749bc44eeceaac30f6b",
+    "random_forest_1feature.joblib": "0b2d57b65b45c487c612fcf2e5b4d4a0a89f101ba75c3de42f3c74baf09032c3"
+   },
+   "elim_threshold": 0.411605566740036,
+   "pm_threshold_val": 0.8229634841889256,
+   "verify_max_abs_val_score_diff": 9.71445146547012e-17
+  },
+  "seed73_gru_w96_full": {
+   "sha256": {
+    "stage1_best.weights.h5": "e4ed78ee6dc253194be64a9398425fc5975fa807b163d05f4a7fb9e4b5b9fa20",
+    "elimination_mlp.weights.h5": "4a24bac7f616aafb0206cfd936233652c6ba5fe442e736aaf2abf1ff91b940ea",
+    "random_forest.joblib": "5ac55111abc9182bee86d3391e0f80543948c526e6dea458e7d02bb60ea43f45",
+    "frozen_params.json": "460588d8bf64f0f11fb28201dc79e6e57bc77125577a730d4a0ed4c0c9d6a00e",
+    "result.json": "afce2614162cfabe690127096f796fd5c3adb79956fb0744007d26a00c0fad04",
+    "player_match_val_scores.csv": "67c186187f8481a8d3839480dc9804ab8166acaaf8bb052a815cf01381ecb881",
+    "stage1_done.json": "991f5153beb4ff5f8f7bf0f38f4236ef96e607f70b5b1dcaf0e632eedecd2197",
+    "random_forest_1feature.joblib": "e42eefa9e84fbd29904541de846534b5f67ddc2d5d19980dfcaadc155536654d"
+   },
+   "elim_threshold": 0.29110702872276306,
+   "pm_threshold_val": 0.7855194863877888,
+   "verify_max_abs_val_score_diff": 9.71445146547012e-17
+  },
+  "seed73_tcn_w96_full": {
+   "sha256": {
+    "stage1_best.weights.h5": "1f1ff01829f4c652c5c3168820047a5926c70f56d2088ab77491601efa9b3b40",
+    "elimination_mlp.weights.h5": "55c9f082fea05e855e225e84058cf3d0adafb70ddf3ab5440ee35d2be4670b0b",
+    "random_forest.joblib": "f865a113004434707bc154fe4c1b4be6e420b771cc7fe4e69f557ba8f9731913",
+    "frozen_params.json": "1aac3619f892f7f6e07c2157b85cb40b2121978faeee34f64a41360a608be95e",
+    "result.json": "d769f0ef5287b2ed68976e98e06e1a4c515407c39ddaab1b56d29adbb386f123",
+    "player_match_val_scores.csv": "3fe65b08b32535b56dc5bf333ef2e35b7fea20d7a6276fdbcb5fff45f6618ebf",
+    "stage1_done.json": "02bae1c2bbf85505d77bf1fc850d6034cd0c638c8dd5fe2bcd58ac9d44da7fe8",
+    "random_forest_1feature.joblib": "2d7c922243630f383a09e07ec2e9d49567b69469e6d4014e33afb82628d22c71"
+   },
+   "elim_threshold": 0.36920395493507385,
+   "pm_threshold_val": 0.8733556085723911,
+   "verify_max_abs_val_score_diff": 9.71445146547012e-17
+  },
+  "seed73_tcn_w48_full": {
+   "sha256": {
+    "stage1_best.weights.h5": "6a6ae11ff427098ecb9c9af960d3af8152a81d95004be14994080897d46425ee",
+    "elimination_mlp.weights.h5": "f3fe4982862cf97a090e5a717a5c86d30b6ee8f1f87ab8c507d7f543bf8355c7",
+    "random_forest.joblib": "3ede6affc549c4bc3663545ccb129aa2cbea545bd0d55d40b0791e4aabea9117",
+    "frozen_params.json": "d2686dd521b362d4a099ad8c6ab9684e85375bce414eb5ebe0211613be76a3c3",
+    "result.json": "ef21b21313749a0102b03fb9883a1c807d36da1f2c16f1dff7158567e2e35de5",
+    "player_match_val_scores.csv": "abb27b964116e1eed8af9996bf445e3dfadda6da08f071480c3b5d2d487d3398",
+    "stage1_done.json": "1a6ab49bf9bbc66310adf78b5ebcc8e01ef02c2b6ed3428d0b58cf06cba0b46d",
+    "random_forest_1feature.joblib": "64b5466bf51eda087f845640f3bf2fb93925bd8322fc43dc967a18bfc5509346"
+   },
+   "elim_threshold": 0.4238947033882141,
+   "pm_threshold_val": 0.7729526434450433,
+   "verify_max_abs_val_score_diff": 9.71445146547012e-17
+  },
+  "seed73_tcn_w48_reduced": {
+   "sha256": {
+    "stage1_best.weights.h5": "0df73381a9b00aaeb024fbdd6594cf43cc9df225e34b347e4cb1f30fad87846c",
+    "elimination_mlp.weights.h5": "537c402bfa21dacda788d24e632d6df1d055d625fea0590d32af77a961558e93",
+    "random_forest.joblib": "fee6d6411b75072d5e132e749848c967c013e2f1be04b56240e5e4a2479cfad5",
+    "frozen_params.json": "d288de06beddb13c419907fff2c0c90ddae722f8ddc69576dabafc54be27eaf9",
+    "result.json": "fddcee8d2b8fef7eee03a8cad5ffcb742d20bc52a8c8004341cdf31b2727193b",
+    "player_match_val_scores.csv": "b9564f346fc649cc04476107372ebbc9ec08c9c3852b83760833b1c7b0e1d661",
+    "stage1_done.json": "2b13f969fd53e45d6f5460113917f151069c173fc5f58890d06e96df099d64f3",
+    "random_forest_1feature.joblib": "a5e1bb4899feffcace48148932ca0abcaff2c7ea5bbc6545e0c21eddbd2668cc"
+   },
+   "elim_threshold": 0.4802378714084625,
+   "pm_threshold_val": 0.783454815776199,
+   "verify_max_abs_val_score_diff": 9.367506770274758e-17
+  }
+ },
+ "inputs": {
+  "abc_inputs/w96_full/train_X.npy": {
+   "sha256": "5ea403d595002fa765f2a810e89dbf5155284b0babc4e0b1563187a2f39205f5",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w96_full/train_y.npy": {
+   "sha256": "0e58b1c9339f6e4c578b2641c880b3c8cbb1c0d8a5ea7fa1a53290613302f674",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w96_full/train_ids.csv": {
+   "sha256": "689ba459879573c0d79e995c36da7a4a1e9b0fd6fb743139a68af20eaafb77d9",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w96_full/val_X.npy": {
+   "sha256": "41a21219fa4f33e0f5467f390b93b8e78277b0bd1545fa82e8c76ffebbf40a8e",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w96_full/val_y.npy": {
+   "sha256": "bb97c9ad28fecdfbd8135d2c5fc8a2eb311de364ff45df2d2374fb0f6a6dadd4",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w96_full/val_ids.csv": {
+   "sha256": "de3ae6396e8179273d706534e94074c89532cac31ccb7585266bb866bad261a9",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs_test/w96_full/test_X.npy": {
+   "sha256": "dda721760f57b28aa619859ffca2428d906f60270b6c7309d28df2970d708616",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs_test/w96_full/test_y.npy": {
+   "sha256": "eb7102bf7195cc37fe5a167f036fd6c3ccb3d07acf802a6cfbf9dc75d909999e",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs_test/w96_full/test_ids.csv": {
+   "sha256": "9e944ffee719502c1504b415e36341ce605e1ec7a9f7ee8d2d2f0e5c0aeb1f7c",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_full/train_X.npy": {
+   "sha256": "e4ab153eebdef8933db7455017888523f5450d4912dc0f1b364fc215e769a7b2",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_full/train_y.npy": {
+   "sha256": "0e58b1c9339f6e4c578b2641c880b3c8cbb1c0d8a5ea7fa1a53290613302f674",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_full/train_ids.csv": {
+   "sha256": "689ba459879573c0d79e995c36da7a4a1e9b0fd6fb743139a68af20eaafb77d9",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_full/val_X.npy": {
+   "sha256": "43f7b3bb699eef471fe94f91420d98cbc721a7b39b26c7c134b425732033a61f",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_full/val_y.npy": {
+   "sha256": "bb97c9ad28fecdfbd8135d2c5fc8a2eb311de364ff45df2d2374fb0f6a6dadd4",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_full/val_ids.csv": {
+   "sha256": "de3ae6396e8179273d706534e94074c89532cac31ccb7585266bb866bad261a9",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs_test/w48_full/test_X.npy": {
+   "sha256": "20a410690fb811825fe6c383ef8364738671b35a457a4afd55f24a1acf30c8e7",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs_test/w48_full/test_y.npy": {
+   "sha256": "eb7102bf7195cc37fe5a167f036fd6c3ccb3d07acf802a6cfbf9dc75d909999e",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs_test/w48_full/test_ids.csv": {
+   "sha256": "9e944ffee719502c1504b415e36341ce605e1ec7a9f7ee8d2d2f0e5c0aeb1f7c",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_reduced/train_X.npy": {
+   "sha256": "40ce209e70ad3cb226de7cf8f7cc30de1d0598a7522fa1cf7863b8ce07eecacf",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_reduced/train_y.npy": {
+   "sha256": "0e58b1c9339f6e4c578b2641c880b3c8cbb1c0d8a5ea7fa1a53290613302f674",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_reduced/train_ids.csv": {
+   "sha256": "689ba459879573c0d79e995c36da7a4a1e9b0fd6fb743139a68af20eaafb77d9",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_reduced/val_X.npy": {
+   "sha256": "e61e267c481d8c95f4e80f17317b9459265606c55590ce5fa089933b9001af00",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_reduced/val_y.npy": {
+   "sha256": "bb97c9ad28fecdfbd8135d2c5fc8a2eb311de364ff45df2d2374fb0f6a6dadd4",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs/w48_reduced/val_ids.csv": {
+   "sha256": "de3ae6396e8179273d706534e94074c89532cac31ccb7585266bb866bad261a9",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs_test/w48_reduced/test_X.npy": {
+   "sha256": "d929ac1ba55f3a969f518bce82bec6781f087e342c3925d56fba2797b5beb986",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs_test/w48_reduced/test_y.npy": {
+   "sha256": "eb7102bf7195cc37fe5a167f036fd6c3ccb3d07acf802a6cfbf9dc75d909999e",
+   "in_protocol_frozen_json": true
+  },
+  "abc_inputs_test/w48_reduced/test_ids.csv": {
+   "sha256": "9e944ffee719502c1504b415e36341ce605e1ec7a9f7ee8d2d2f0e5c0aeb1f7c",
+   "in_protocol_frozen_json": true
+  }
+ },
+ "code": {
+  "abc_test_eval.py": "a7a88caacf23af13fcf2ca8f16c45f183f7e5f6dd726934b1904ed7d109d6181",
+  "abc_test_analyze.py": "84ab10a4b56c5f36f44d65f3b390de2faf0a23fbeccce28dc7666dd66e28766d",
+  "study1_pipeline.py": "aecb40867548d378c0cc14afc272f3b724100cd8a67eee100bf395029a5e6b5a"
+ },
+ "analysis_spec": {
+  "bootstrap": "paired player-cluster (steamid), B=2000, numpy seed 20261214, 95% percentile intervals",
+  "contrasts": [
+   "TCN96full - GRU96full",
+   "TCN48full - TCN96full",
+   "TCN48reduced - TCN48full"
+  ],
+  "rules": {
+   "study1": "3-feature forest (saved) with validation-F1 threshold",
+   "authors": "1-feature forest (original_prediction_avg), fitted on regenerated train table with random_state=seed, predict = probability > 0.5"
+  }
+ },
+ "versions": {
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ }
+}

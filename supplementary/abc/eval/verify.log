@@ -1,0 +1,42 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797250906.117518   32888 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797250910.383773   32888 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+E0000 00:00:1797250912.504291   32888 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:23:17 seed17_gru_w96_full verify pass max|dscore| 9.80118763926896e-17 elim thr 0.3272436261177063 0.3272436261177063
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:24:48 seed17_tcn_w96_full verify pass max|dscore| 9.71445146547012e-17 elim thr 0.4219774007797241 0.4219774007797241
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:25:33 seed17_tcn_w48_full verify pass max|dscore| 8.326672684688674e-17 elim thr 0.4511875510215759 0.4511875510215759
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:26:18 seed17_tcn_w48_reduced verify pass max|dscore| 8.326672684688674e-17 elim thr 0.46830737590789795 0.46830737590789795
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:27:31 seed42_gru_w96_full verify pass max|dscore| 9.71445146547012e-17 elim thr 0.28947222232818604 0.28947222232818604
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:28:59 seed42_tcn_w96_full verify pass max|dscore| 1.1102230246251565e-16 elim thr 0.38928520679473877 0.38928520679473877
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:29:46 seed42_tcn_w48_full verify pass max|dscore| 9.367506770274758e-17 elim thr 0.4252685606479645 0.4252685606479645
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:30:29 seed42_tcn_w48_reduced verify pass max|dscore| 9.71445146547012e-17 elim thr 0.411605566740036 0.411605566740036
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:31:40 seed73_gru_w96_full verify pass max|dscore| 9.71445146547012e-17 elim thr 0.29110702872276306 0.29110702872276306
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:33:07 seed73_tcn_w96_full verify pass max|dscore| 9.71445146547012e-17 elim thr 0.36920395493507385 0.36920395493507385
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:33:51 seed73_tcn_w48_full verify pass max|dscore| 9.71445146547012e-17 elim thr 0.4238947033882141 0.4238947033882141
+/usr/local/lib/python3.13/dist-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+12:34:36 seed73_tcn_w48_reduced verify pass max|dscore| 9.367506770274758e-17 elim thr 0.4802378714084625 0.4802378714084625
+12:34:36 verify phase finished; all pass = True

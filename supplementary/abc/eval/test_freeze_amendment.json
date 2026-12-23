@@ -1,0 +1,7 @@
+{
+ "amended_at_utc": "2026-12-14 12:51:09",
+ "abc_test_eval.py_sha256_before": "a7a88caacf23af13fcf2ca8f16c45f183f7e5f6dd726934b1904ed7d109d6181",
+ "abc_test_eval.py_sha256_after": "86bb3c1003576d5ce39222cc7e1b1e5cb25451bea05eb18768882159f6fcb3a7",
+ "reason": "First test run (seed17 gru w96 full) crashed with KeyError after prediction, in a column-drop (columns p and b do not exist in the player-match table), before any metric was computed or seen. Fix: drop only bt and ps. A second change lets the test phase accept the amended script hash. Models, thresholds, forests, rules and inputs are unchanged.",
+ "consequence": "test set C was read twice for seed17_gru_w96_full (first read aborted by the error, nothing computed or viewed; second read is the evaluation). The access log shows both reads."
+}
